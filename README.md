@@ -1,9 +1,6 @@
-# Small hand-drawn games
+# reallogo.github.io
 
-The public pages for the games (served by GitHub Pages at https://fbimoe.github.io/):
+GitHub Pages site (https://reallogo.github.io/):
 
-- `sketchgolf/` – Sketch Golf support page
-- `sketchgolf/privacy.html` – Sketch Golf privacy policy
-
-Plain HTML and CSS, no build step, no scripts and no third-party requests. The title font is Caveat (SIL Open Font
-License 1.1, `assets/Caveat-OFL.txt`).
+- `index.html` – points to https://moonballstudio.com/ (the games moved there 2026-12-03)
+- `inbox-agent/` – Inbox Agent home + privacy policy (Google OAuth branding links)
